@@ -1,0 +1,12 @@
+{
+  "hostname": "fedora",
+  "uptime": "49 minutes",
+  "load": "0.19 0.47 0.61",
+  "memory_used_mb": "2342",
+  "memory_total_mb": "3665",
+  "disk_used": "20G",
+  "disk_total": "465G",
+  "disk_percent": "5%",
+  "kernel": "6.18.16-200.fc43.x86_64",
+  "dashboard_container": "stopped"
+}

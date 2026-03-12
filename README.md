@@ -20,6 +20,26 @@ The goal is to build practical skills in:
 - local web hosting
 - self-hosted service dashboards
 
+## Features
+
+- Lightweight homelab dashboard served from an nginx container
+- Live system stats generated from shell scripts
+- Podman-based deployment on Fedora Linux
+- systemd user services for automatic startup
+- Designed for low-spec older hardware
+
+## Live Metrics Displayed
+
+- Hostname
+- Uptime
+- Load average
+- Memory usage
+- Disk usage
+- Kernel version
+- Dashboard container status
+
+## Services
+
 ## Run
 
 ```bash

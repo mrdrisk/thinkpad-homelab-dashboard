@@ -1,44 +1,65 @@
 <!DOCTYPE html>
-<html lang'"en".
+<html lang="en">
 <head>
-  <meta charset+"UTF-8">
-  <met name+"viewport" content="width=decive-width,
-initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>ThinkPad Homelab Dashboard</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <div class="container">
     <h1>ThinkPad Homelab Dashboard</h1>
-    <p class="subtitle">Fedora + Podman + Nginx on a revived ThinkPad E580</p>
+    <p class="subtitle">Fedora + Podman + nginx on a revived ThinkPad E580</p>
 
-  <div class="card-grid">
-    <a class="card" href="http://localhost:8080">
-      <h2>Dashboard</h2>
-      <p>Main local dashboard page</p>
-    </a>
+    <div class="card-grid">
+      <div class="card">
+        <h2>Hostname</h2>
+        <p id="hostname">Loading...</p>
+      </div>
 
-    <a class="card" href="#">
-      <h2>Future Service 1</h2>
-      <p>Placeholder for Vaultwarden, Filebrowser, or another app</p>
-    </a>
+      <div class="card">
+        <h2>Uptime</h2>
+        <p id="uptime">Loading...</p>
+      </div>
 
-    <a class="card" href="#">
-      <h2>Future Service 2</h2>
-      <p>Placeholder for monitoring, Pi-hole, or media tools</p>
-    </a>
+<div class="card">
+        <h2>Load Average</h2>
+        <p id="load">Loading...</p>
+      </div>
 
-    <a class="card" href="https://github.com/mrdrisk" target="_blank" rel="noopener noreferrer">
-      <h2>GitHub</h2>
-      <p>My Github Profile</p>
-    </a>
+      <div class="card">
+        <h2>Memory Usage</h2>
+        <p id="memory">Loading...</p>
+      </div>
+
+      <div class="card">
+        <h2>Disk Usage</h2>
+        <p id="disk">Loading...</p>
+      </div>
+
+      <div class="card">
+        <h2>Kernel</h2>
+        <p id="kernel">Loading...</p>
+      </div>
+
+<div class="card">
+        <h2>Dashboard Container</h2>
+        <p id="dashboard-container">Loading...</p>
+      </div>
+
+      <a class="card" href="https://github.com/mrdrisk" target="_blank" rel="noopener noreferrer">
+        <h2>GitHub</h2>
+        <p>My GitHub profile</p>
+      </a>
+    </div>
+
+    <div class="info-box">
+      <h2>About This Project</h2>
+      <p>This homelab runs on a Lenovo ThinkPad E580 using Fedora Linux, Podman containers, and a lightweight nginx web server.</p>
+      <p>Goal: build practical Linux, container, and self-hosting skills on older hardware.</p>
+    </div>
   </div>
 
-  <div class="info-box">
-    <h2>About This Project</h2>
-    <p>This homelab runs on a Lenovo ThinkPad E580 using Fedora Linux, Podman containers, and a lightweight nginx web server.</p>
-    <p>Goal: Build practical Linux, container, and self-hosting skills on older hardware.</p>
-  </div>
-</div>
+  <script src="script.js"></script>
 </body>
 </html>
